@@ -1,7 +1,7 @@
 (function () {
   "use strict";
   var items = [
-    { title: "ChatGPT integration", image: "poster.jpg?v=6f95c29", video: "demo.mp4?v=6f95c29" },
+    { title: "ChatGPT integration", image: "poster-71fefb8.jpg", video: "demo-71fefb8.mp4" },
     { title: "Portfolio management · product visualization", image: "portfolio.webp" },
     { title: "Real-time market data & trading", image: "amazon.webp" }
   ];
