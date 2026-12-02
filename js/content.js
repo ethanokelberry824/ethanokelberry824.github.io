@@ -225,6 +225,14 @@ window.SITE = {
      ------------------------------------------------------------------------ */
   projects: [
     {
+      id: "project-marketlab",
+      size: "feature",
+      title: "MarketLab — AI Trading Simulator",
+      when: "Fall 2026 · In development",
+      summary: "A full-stack, cloud-hosted paper trading platform that connects real-time market data with ChatGPT and Claude through a custom MCP server.",
+      stack: ["React", "TypeScript", "Python", "Flask", "PostgreSQL", "Azure", "MCP", "WorkOS"],
+    },
+    {
       id: "project-nba",
       size: "feature",
       title: "NBA Player Points Predictor",

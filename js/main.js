@@ -377,12 +377,14 @@
     var featured = shown.filter(function (p) { return p.size !== "compact"; });
     var compact = shown.filter(function (p) { return p.size === "compact"; });
     wrap.innerHTML = featured.map(function (p) {
+      if (p.id === "project-marketlab") return window.MarketLabGallery.markup(p);
       return '<article class="card project reveal" id="' + esc(p.id) + '">' + info(p) +
         '<div class="demo" data-visual="' + esc(p.visual || "") + '">' + visual(p) + "</div></article>";
     }).join("") +
       (compact.length ? '<div class="project-grid">' + compact.map(function (p) {
         return '<article class="card project project-sm reveal" id="' + esc(p.id) + '">' + info(p) + "</article>";
       }).join("") + "</div>" : "");
+    if (window.MarketLabGallery) window.MarketLabGallery.mount(wrap);
     $$(".demo", wrap).forEach(function (el) {
       var v = el.getAttribute("data-visual");
       if (v && v !== "outline" && v !== "results" && window.Demos) window.Demos.mount(v, el);
